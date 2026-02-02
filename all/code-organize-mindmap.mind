@@ -1,0 +1,429 @@
+{
+  "root": {
+    "data": {
+      "text": "个人代码库整理：Projects & Demos（轻松上手版）"
+    },
+    "children": [
+      {
+        "data": {
+          "text": "1 目标（你想要的“清晰”）"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "随时能找到：1分钟定位项目/片段"
+            }
+          },
+          {
+            "data": {
+              "text": "随时能跑起来：有最小运行说明"
+            }
+          },
+          {
+            "data": {
+              "text": "随时能丢掉：过期/无价值的能快速归档"
+            }
+          },
+          {
+            "data": {
+              "text": "随时能复用：代码片段、模板可搜索可搬运"
+            }
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "2 顶层结构（你提到的 01/02/03/04/90）"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "00_inbox（临时收纳：先丢进来再分）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "来源：桌面/下载/旧硬盘/聊天发来的zip"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "01_builds（从0写、准备长期维护/可演示的项目）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "标准：可运行 + README + 依赖声明"
+                }
+              },
+              {
+                "data": {
+                  "text": "建议：一个项目一个文件夹（可含多语言）"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "02_forks（Fork/二改/借鉴：保留上游信息）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "保留：upstream 链接、commit 记录、补丁说明"
+                }
+              },
+              {
+                "data": {
+                  "text": "改动少：尽量用 patch/branch 记录差异"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "03_playground（实验场：临时想法、探索、PoC）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "规则：设“到期日/下一步”，过期就归档"
+                }
+              },
+              {
+                "data": {
+                  "text": "适用：多文件 demo、需要跑通链路的尝试"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "04_snippets（小片段：单文件或很少文件）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "结构：按语言分：python/ ts/ js/ bash/ ..."
+                }
+              },
+              {
+                "data": {
+                  "text": "每个片段：顶部注释=用途+输入输出+例子"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "10_templates（脚手架/模板：新项目一键开）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "py：pyproject/uv/pytest/pre-commit"
+                }
+              },
+              {
+                "data": {
+                  "text": "ts/js：eslint/prettier/vitest"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "90_archive（封存：不删，但不再打扰你）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "只做两件事：可回看 + 可搜索（留索引）"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "3 最小规范（让“能回顾”变得省事）"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "README.md（30秒写完的模板）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "What：这是做什么的？（一句话）"
+                }
+              },
+              {
+                "data": {
+                  "text": "Why：当时为什么写？要解决什么？"
+                }
+              },
+              {
+                "data": {
+                  "text": "How：怎么跑？（最短命令）"
+                }
+              },
+              {
+                "data": {
+                  "text": "Status：现在状态（active/paused/done）"
+                }
+              },
+              {
+                "data": {
+                  "text": "Next：下一步（最多3条）"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "命名规则（让你靠文件名就能判断）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "Playground/Demo：YYYYMMDD-关键词-简短描述"
+                }
+              },
+              {
+                "data": {
+                  "text": "Fork：upstreamName__你的改动点"
+                }
+              },
+              {
+                "data": {
+                  "text": "Snippet：动词开头 + 关键词（parse_xxx.py）"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "标签与索引（可选但很爽）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "项目内：tags: cli / web / ai / data / algo / tools"
+                }
+              },
+              {
+                "data": {
+                  "text": "仓库根：INDEX.md（自动/半自动汇总）"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "4 轻松整理流程（一次上手，后面靠习惯）"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "Step A 收拢：所有散落的先移动到 00_inbox/"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "别分类、别重构：只做“集中”"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "Step B 15秒分流（按问题回答）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "要长期维护/可演示？→ 01_builds"
+                }
+              },
+              {
+                "data": {
+                  "text": "是别人项目二改？→ 02_forks"
+                }
+              },
+              {
+                "data": {
+                  "text": "只是探索/验证想法？→ 03_playground"
+                }
+              },
+              {
+                "data": {
+                  "text": "只是代码片段/技巧？→ 04_snippets"
+                }
+              },
+              {
+                "data": {
+                  "text": "确定不再碰？→ 90_archive"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "Step C 补最小信息（只补“能跑/能看懂”）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "有运行方式：命令、入口、依赖"
+                }
+              },
+              {
+                "data": {
+                  "text": "没有运行方式：写“用途+示例输入输出”"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "Step D 设规则：到期清理（把内耗变成流程）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "Playground：30/60/90天不动→归档"
+                }
+              },
+              {
+                "data": {
+                  "text": "Archive：保留索引+关键文件，删大缓存"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "Step E 每周10分钟维护（防止再次失控）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "只看 00_inbox：清空或移动"
+                }
+              },
+              {
+                "data": {
+                  "text": "只做3件事：归类/补README/归档"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "5 处理“更复杂”的常见场景"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "多语言同一项目（py + ts/js）"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "仍放一个项目目录：/backend(py) + /frontend(ts)"
+                }
+              },
+              {
+                "data": {
+                  "text": "根 README 写整体启动；子目录写各自启动"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "demo 关联多个文件"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "少量文件：03_playground/一个目录"
+                }
+              },
+              {
+                "data": {
+                  "text": "通用片段：拆到 04_snippets，并在 demo 里引用"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "Notebook/数据/大文件"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "数据不进 git：放 data/ 并写获取方式"
+                }
+              },
+              {
+                "data": {
+                  "text": "生成物：统一放 .cache/ 或 out/，可一键清理"
+                }
+              }
+            ]
+          },
+          {
+            "data": {
+              "text": "从别处拷贝来的“参考代码”"
+            },
+            "children": [
+              {
+                "data": {
+                  "text": "进 04_snippets + 顶部写来源链接/作者/日期"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data": {
+          "text": "6 自动化（可选：让整理越来越轻）"
+        },
+        "children": [
+          {
+            "data": {
+              "text": "仓库根脚本：generate_index（扫 README/tags 生成 INDEX.md）"
+            }
+          },
+          {
+            "data": {
+              "text": "搜索：ripgrep + fzf（按关键词秒找）"
+            }
+          },
+          {
+            "data": {
+              "text": "统一入口：Makefile/justfile（run/test/lint/clean）"
+            }
+          },
+          {
+            "data": {
+              "text": "预提交：pre-commit（格式化/静态检查）"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
